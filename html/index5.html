@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAGwAqAMBIgACEQEDEQH/xAAaAAADAQEBAQAAAAAAAAAAAAAAAQIDBAUG/8QAGxABAQEBAQEBAQAAAAAAAAAAAAECESEDMhL/xAAZAQEBAQEBAQAAAAAAAAAAAAAAAQIDBAX/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAQIR/9oADAMBAAIRAxEAPwD7bOXRiIzG2I5PlxpiNJE4X0dYR0UUKqNcOfNb4o1lrlcqIqUdYuAumrRgBQHwjEKxnprYz1BnTOorSs6rlT6CAjzJGmYUlaZjDnIrK0yKGwlQAZjbKMxrIN5VKuJkVBuGcIdGlAoaqZkOqGjSulRKzsRY0sTwcrGfDV/IVOOGZXMlGkc2YkxfEwDOekrCkXlrERY6Q+nKz6qUVoUpQ4NKhlDGjBBQyoAhFwwqFwwYPNz61kYfOumMPPmstlFaEASLzkovMFiuHIDg2mwRdhQF5PhZXFbhcMwNFwcUXQIcVIfFRHBxR8UQZ2AV5Hykrocvyroze565vHmnRmFbV4VuHIueFmKo1DkPhQ4jR8KRRyKpyGIFbMA+CgcAAGRgAA0gsI7SFeL8/NcdGZyccubZeunN6w8WVdXlMi8frg6ReTOZhDZw4UXINSAzMa4IcIxT4AFUAGKRgCAUBpE0CgHj5z1rJzPUfNtZ5xh45Bi2tcT3rPDfMHXKikUINnmKTFWjQBQxTiuDgVqAGBSMBQyMhABAomg7AD//2Q==');
+            background-size: cover;
+            background-repeat: no-repeat;
+            padding: 150px;
+            font-size: 50px;
+            text-align: center;
+            text-shadow: 2px 2px 5px;
+            color: rgb(0, 0, 0);
+        }
+        button{
+            padding: 20px;  
+            border-radius: 10px;
+        }
+        button:hover{
+            background-color: cornflowerblue;
+        }
+        h1{
+            background-image: url('data:image/jpeg;base64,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');
+            padding: 100px;
+        }
+        h2{
+            background-color: rgba(85, 107, 47, 0.639);
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+</head>
+<body>
+    <div>
+        SINDHU SRI
+        <p>
+        <i class="fa-solid fa-house"></i>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <i class="fa-brands fa-whatsapp"></i>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <i class="fa-brands fa-instagram"></i>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <i class="fa-regular fa-envelope"></i>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </p>
+        <button>
+                Profile
+            </button>
+            <button>
+                Activity
+            </button>
+    </div><br><br>
+    <div id="topdiv">
+        <div id="div">
+            THIS IS CONTENT
+        </div>
+    </div>
+</body>
+</html>

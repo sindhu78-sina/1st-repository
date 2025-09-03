@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <style>
+    .container{
+        background-image: url('https://thumbs.dreamstime.com/b/light-olive-green-abstract-watercolor-art-background-space-design-daub-stain-light-olive-green-abstract-watercolor-art-259044095.jpg');
+        border-radius: 30px;
+        padding: 30px;
+        color: rgb(10, 10, 10);
+        font-size: 30px;
+        background-size: 200% 200%;
+        animation: motion 5s ease infinite, morph 3s ease-in-out infinite;
+    }
+    @keyframes motion {
+       0% {background-position: 0% 50%; }
+       50% {background-position: 100% 50%; }
+       100% {background-position: 0% 50%; }
+    }
+    @keyframes morph {
+         0% { border-radius: 50% 50%; }
+       50% { border-radius: 100% 50%; }
+       100% { border-radius: 0% 50%; }
+    }
+   </style>
+</head>
+<body>
+   <div class="container">
+   <p class="para1">para1</p>
+   <p class="para2">para2</p>
+   <p class="para3">para3</p>
+   <p class="para4">para4</p>
+   <p class="para5">para5</p>
+   <p class="para6">para6</p>
+   <p class="para7">para7</p>
+   </div>
+</body>
+</html>
